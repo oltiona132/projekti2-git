@@ -8,5 +8,6 @@
 </head>
 <body>
     <h3>Ky eshte projekti i dyte ne git</h3>
+    <p>Today was cold</p>
 </body>
 </html>
